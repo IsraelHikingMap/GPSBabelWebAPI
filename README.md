@@ -13,4 +13,8 @@ This is a very simple project aimed to make GPSBabel a micro service that does n
 
 Please note that this implementation hold a security risk for parameters variable so this service should not be exposed publicly!
 
-The image is published to the GitHub Container Registry for both `linux/amd64` and `linux/arm64`: `ghcr.io/israelhikingmap/gpsbabelwebapi`
+The image is published to the GitHub Container Registry for both `linux/amd64` and `linux/arm64`:
+
+```
+docker run -p 11987:80 ghcr.io/israelhikingmap/gpsbabelwebapi
+```
